@@ -1,0 +1,20 @@
+# Local credentials and runtime state
+/config.php
+/.env
+/.env.*
+!/.env.example
+/.local/
+/var/
+/storage/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.sql.gz
+*.bak
+/backups/
+/vendor/
+/node_modules/
+/OPEN-SOURCE-REVIEW.md
